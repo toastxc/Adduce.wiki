@@ -4,7 +4,7 @@
 Each project needs its own directory with a conf.toml file, examples of  this conf can be found
 [here](https://github.com/toastxc/Adduce/blob/rss/config/index/conf.toml)
 The available options for conf.toml can be found 
-[here](404.html)
+[here](https://github.com/toastxc/Adduce/wiki/Adduce-Config)
 
 ```bash
 mkdir index
