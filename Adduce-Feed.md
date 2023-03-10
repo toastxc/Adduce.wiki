@@ -31,3 +31,6 @@ nohup watch "adduce feed publish document html" &
 firefox --new-tab ./feed/export/document.html
 adduce feed edit document
 ```
+
+## Advanced Usage
+For more complex workloads or more control over Adduce we recommend reading [Conf Documentation](https://github.com/toastxc/Adduce/wiki/Adduce-Config) or trying out [Adduce standard](https://github.com/toastxc/Adduce/wiki/Adduce-Standard)
